@@ -56,7 +56,7 @@ The project is designed for students, librarians and administrators, providing f
 | Git & GitHub | Version control and project hosting |
 
 ## 📂 Project Structure
-
+```text
 library-management-system/
 │
 ├── admin/             # Admin and librarian modules
@@ -77,7 +77,7 @@ library-management-system/
 ├── feedback.php       # Feedback page
 ├── README.md
 └── LICENSE
-
+```
 ## ⚙️ Requirements
 
 To run this project locally, you need:
